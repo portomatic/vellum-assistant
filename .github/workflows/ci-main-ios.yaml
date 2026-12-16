@@ -26,7 +26,7 @@ jobs:
     #
     # Runner and Xcode match `release-ios.yaml` so this check exercises the
     # same toolchain that produces TestFlight builds.
-    runs-on: macos-15
+    runs-on: macarm-macos-15
     # The unsigned Xcode build is what needs the room here; the icon drift
     # check rasterizes 54 icons in seconds. A `macos-15` runner is slow and
     # variable enough that a tighter budget fails on time alone.
